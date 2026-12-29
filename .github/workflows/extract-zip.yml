@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir -p extracted
           unzip -o HoghooghYar_Android_Starter.zip -d extracted
-          rsync -a --exclude='.github/' extracted/ ./
+          rsync -a extracted/ ./
           rm -rf extracted HoghooghYar_Android_Starter.zip
 
       - name: Commit extracted project
